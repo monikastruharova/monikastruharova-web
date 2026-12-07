@@ -223,8 +223,21 @@ Prijmi teda odo mňa túto krátku meditáciu ako malý darček na tvoju cestu k
                 <p className="text-xs font-semibold tracking-wide text-sage-dark uppercase">
                   Príbehy zo života
                 </p>
-                <h3 className="mt-2 font-serif text-lg text-ink">{post.title}</h3>
-                <p className="mt-2 line-clamp-3 text-sm text-ink-soft">{post.excerpt}</p>
+                {post.coverSrc ? (
+                  <div className="mt-2.5 flex items-start gap-3.5">
+                    <Image
+                      src={post.coverSrc}
+                      alt=""
+                      width={64}
+                      height={64}
+                      className="h-14 w-14 shrink-0 rounded-2xl border border-sand/80 object-cover object-top"
+                    />
+                    <h3 className="font-serif text-lg leading-snug text-ink">{post.title}</h3>
+                  </div>
+                ) : (
+                  <h3 className="mt-2 font-serif text-lg leading-snug text-ink">{post.title}</h3>
+                )}
+                <p className="mt-2.5 line-clamp-3 text-sm text-ink-soft">{post.excerpt}</p>
               </Link>
             ))}
           </div>

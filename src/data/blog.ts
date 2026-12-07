@@ -41,6 +41,92 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "svet-je-jedno-velke-zrkadlo",
+    title: "Svet je jedno veľké zrkadlo",
+    category: "pribehy-zo-zivota",
+    excerpt:
+      "Život nereaguje na to, čo si zmyslíme v hlave, ale na to, čo skutočne prežívame vo svojom vnútri. O zrkadlení vo vzťahoch, práci a o fáze ticha pred zmenou.",
+    ctaLabel: "Objav terapiu Cesta",
+    ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-svet-je-jedno-velke-zrkadlo.jpg",
+    coverWidth: 1024,
+    coverHeight: 1024,
+    pending: false,
+    body: [
+      { type: "p", text: "Všetci to dôverne poznáme." },
+      {
+        type: "p",
+        text: "Sú obdobia, kedy sa veľmi snažíme zmeniť veci okolo seba. Chceme viac pochopenia v partnerskom vzťahu, túžime po lepšom ocenení v práci, alebo hľadáme ľudí, s ktorými by sme sa jednoducho cítili dobre. Ale čím viac tlačíme na pílu, tým viac narážame na múr. Akoby sa svet okolo nás zbláznil a rozhodol sa hrať hru na ignoráciu.",
+      },
+      {
+        type: "p",
+        text: "O zákone príťažlivosti sa toho popísalo naozaj veľa. Aj ja sa tejto téme venujem v článkoch s názvom „Ako si správne želať“. Ako často však počujete, že musíte myslieť pozitívne a neustále si niečo vizualizovať?",
+      },
+      {
+        type: "p",
+        text: "Možno ste to tiež skúsili. Lenže realita vás potom dobehla a vy ste ani netušili, kde sa stala chyba. Ak s tým máte skúsenosti, tak vám teraz už pravdepodobne naskakuje husia koža, pretože už dávno viete, že život sa nedá len tak prefarbiť na ružovo. Tak prečo to teda raz funguje, inokedy zas nie?",
+      },
+      {
+        type: "p",
+        text: "Lebo život nereaguje na to, čo si zmyslíme v hlave, ale na to, čo skutočne prežívame vo svojom vnútri. Ako výstižne povedal Wayne Dyer:",
+      },
+      {
+        type: "quote",
+        text: "„Vesmír nefunguje na princípe Ukáž a ja ti uverím, ale na princípe Uver a ja ti ukážem.“",
+      },
+      {
+        type: "p",
+        text: "Tento jediný výrok v sebe skrýva celú podstatu zrkadlenia. Svet je totiž ako jedno obrovské, no celkom spravodlivé zrkadlo.",
+      },
+      { type: "h2", text: "Kde sa so zrkadlom stretávame najčastejšie?" },
+      {
+        type: "p",
+        text: "S týmto neobyčajným zrkadlom sa často stretávame v celkom obyčajných situáciách:",
+      },
+      {
+        type: "list",
+        items: [
+          "V partnerskom vzťahu — Ak máme strach, že pre toho druhého nie sme dosť dobrí, začneme partnera nevedomky podozrievať, tlačiť alebo sa prispôsobovať na úkor seba. Zrkadlo nám potom vráti presne to, čoho sa najviac bojíme – chlad, odstup alebo pocit nepochopenia.",
+          "V práci a pri komunikácii — Ak konáme v kŕči a so skrytým pocitom „toto musím spraviť, aby ma konečne ocenili“, ľudia okolo nás ucítia tlak. Namiesto nadšenia sa prirodzene stiahnu, pretože cítia, že my sami nie sme v pohode.",
+          "V hľadaní pokoja — Ak sa snažíme „vybojovať si pokoj“ tým, že neustále riešime spory, sťažujeme sa na nespravodlivosť a ukazujeme prstom na iných, zrkadlo nám okamžite pošle do cesty ďalšie dôvody na hnev.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Zrkadlo nehľadá chyby a nepoučuje. Toto zrkadlo iba nemilosrdne a verne odráža našu vnútornú atmosféru.",
+      },
+      {
+        type: "quote",
+        text: "Nemôžeme sa pred neho postaviť, zamračiť sa a kričať naň, aby sa usmialo ako prvé. Ten úsmev musí vždy prísť z našej strany.",
+      },
+      { type: "h2", text: "Fáza ticha pred novým odrazom" },
+      {
+        type: "p",
+        text: "Zásadné zmeny však väčšinou neprichádzajú zo dňa na deň.",
+      },
+      {
+        type: "p",
+        text: "Keď sa rozhodneme zmeniť svoj postoj a prestaneme sa pasívne prispôsobovať okolnostiam, často nastane zvláštna fáza ticha. Je to akýsi medzipriestor, keď z nášho života postupne odchádzajú nielen staré vzorce správania, ale aj ľudia, ktorí s nimi súviseli, no tí noví tu ešte nie sú.",
+      },
+      {
+        type: "p",
+        text: "Mnohí z nás v tomto momente podľahnú panike a vrátia sa späť k jedinej istote, ktorú poznajú. Zrkadlo však iba potrebuje čas, aby zachytilo našu novú tvár. A tento medzipriestor nie je žiadnym systémovým zlyhaním. Je to čas, v ktorom si môžeme ujasniť a pevne ukotviť svoju vlastnú hodnotu.",
+      },
+      {
+        type: "p",
+        text: "Keď prestaneme žiadať a začneme vyžarovať, keď spravíme ten tichý krok k sebe a keď si dovolíme cítiť pokoj, úctu k sebe a radosť bez toho, aby nám ich musel niekto schváliť, niečo v našom živote sa preklopí. V tom momente zhodíme staré pomyselné brnenie. Prestávame byť tým človekom, ktorý neustále niečo kŕčovito hľadá a vyžaduje. Stávame sa človekom, ktorý sa už cíti naplnený a celistvý.",
+      },
+      {
+        type: "p",
+        text: "Nové príležitosti, milšie rozhovory s blízkymi a hlboký pocit slobody neprídu ako odmena za to, že sme sa snažili o tom všetkých presvedčiť. Prídu ako prirodzený odraz našej transformácie.",
+      },
+      {
+        type: "quote",
+        text: "Doprajme si čas. Buďme k sebe láskaví a žime s vedomím, že naša hodnota nezávisí od okamžitých reakcií okolia. Svet si našu novú energiu všimne. Hneď ako si ju všimneme my sami.",
+      },
+    ],
+  },
+  {
     slug: "krok-1-von-zo-zony-komfortu-a-odhalenie-mojej-novej-vyzvy",
     title: "Krok 1 — Von zo zóny komfortu a odhalenie mojej novej výzvy",
     category: "pribehy-zo-zivota",
@@ -449,6 +535,9 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Príbeh o tom, ako sa telo prihovára rečou pohybu skôr, než sa mu prihovorí myseľ.",
     ctaLabel: "Spoznaj Intuitívny tanec",
     ctaHref: "/sluzby/intuitivny-tanec",
+    coverSrc: "/images/blog-tanec-srdca-1.jpg",
+    coverWidth: 682,
+    coverHeight: 1024,
     pending: false,
     body: [
       { type: "p", text: "Milujem hudbu a zbožňujem tanec." },
@@ -489,6 +578,9 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Pokračovanie príbehu o odvahe vykročiť za tým, po čom srdce skutočne túži.",
     ctaLabel: "Spoznaj Intuitívny tanec",
     ctaHref: "/sluzby/intuitivny-tanec",
+    coverSrc: "/images/blog-tanec-srdca-2.jpg",
+    coverWidth: 1024,
+    coverHeight: 682,
     pending: false,
     body: [
       { type: "p", text: "Po neplánovanom valčíku v zubnej ambulancii prišlo obdobie tanečného ticha." },
@@ -526,6 +618,9 @@ export const blogPosts: BlogPost[] = [
     excerpt: "O tom, čo sa uvoľní, keď dovolíme telu plakať pohybom.",
     ctaLabel: "Spoznaj Intuitívny tanec",
     ctaHref: "/sluzby/intuitivny-tanec",
+    coverSrc: "/images/blog-slzy-na-parkete.jpg",
+    coverWidth: 682,
+    coverHeight: 1024,
     pending: false,
     body: [
       { type: "p", text: "Bola som vyčerpaná a asi vyhorená. Neviem, či som takýto pocit už niekedy mala, ale myslím, že toto bola moja hranica. Hranica, ktorá sa už nedala prekročiť, no akoby sa o to akási neviditeľná sila neustále pokúšala." },
@@ -565,6 +660,9 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Úvod do somatickej cesty k sebe bez choreografie a tlaku na výkon.",
     ctaLabel: "Spoznaj Intuitívny tanec",
     ctaHref: "/sluzby/intuitivny-tanec",
+    coverSrc: "/images/blog-co-je-intuitivny-tanec.jpg",
+    coverWidth: 1024,
+    coverHeight: 1024,
     pending: false,
     body: [
       { type: "p", text: "Deti si ho pamätajú, no dospelí zabudli. A pritom máme intuitívny tanec v DNA a tancujeme ho už tisíce rokov!" },
@@ -1339,6 +1437,92 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "Stretnutie ma naučilo, že vždy tu bdie niekto, kto pozná moje kroky a vie lepšie, čo ma má posunúť v živote dopredu." },
       { type: "p", text: "Moja myseľ sa snažila mať všetko pod kontrolou. Úpenlivo si šla za tým, čo chcela." },
       { type: "p", text: "No vesmír vedel lepšie, čo mi poslúži. Preto mi poslal do života stretnutie, na ktorom som možno nedostala to, čo som očakávala. No dostala som oveľa viac. A pochopila som to až vtedy, keď som prestala odmietať." },
+    ],
+  },
+  {
+    slug: "dvojplamene-a-magia-zrkadlenia",
+    title: "Dvojplamene a mágia zrkadlenia: Keď sa tvoja duša pozerá sama na seba",
+    category: "tajomny-svet-dvojplamenov",
+    excerpt:
+      "Stretnutie s Dvojplameňom je ako obrovský výbuch svetla v tme. O zrkadle závislosti, kontroly či vlastnej zrady — a o tom, ako vrátiť energiu späť k sebe.",
+    ctaLabel: "Preskúmať tému Dvojplameň",
+    ctaHref: "/dvojplamen",
+    coverSrc: "/images/blog-dvojplamene-a-magia-zrkadlenia.jpg",
+    coverWidth: 1024,
+    coverHeight: 1024,
+    pending: false,
+    body: [
+      {
+        type: "p",
+        text: "V článku „Svet je jedno veľké zrkadlo“ sa síce nevenujem špeciálne dvojplameňom, ale píšem v ňom o zrkadlách a zrkadlení energií. Preto odporúčam prečítať si ho skôr, než sa ponoríme do témy zrkadiel u dvojplameňov. Poskytne ti lepšie pochopenie v širšom kontexte.",
+      },
+      {
+        type: "p",
+        text: "A teraz sa poďme pozrieť na Dvojplamene z novej perspektívy... Pretože keď sa tvoja duša pozerá sama na seba, svet okolo sa na chvíľu zastaví.",
+      },
+      {
+        type: "p",
+        text: "Ak je náš bežný život tichým odrazom našich myšlienok, spojenie Dvojplameňov je ako obrovský výbuch svetla v tme. Je to moment, kedy sa tvoja duša pozerá na svoju druhú polovicu a po prvýkrát v živote sa vidí úplne nahá, bez akýchkoľvek masiek a obranných štítov.",
+      },
+      {
+        type: "p",
+        text: "Ako však vieme, stretnutie s Dvojplameňom nie je romantická rozprávka s rýchlym šťastným koncom. Je to hlboko duchovný a alchymistický proces. Dvojplameň totiž neprichádza do tvojho života len preto, aby naplnil tvoje predstavy o dokonalom vzťahu.",
+      },
+      {
+        type: "quote",
+        text: "Prichádza predovšetkým ako posol tvojej vlastnej duše s jedinou, no nesmierne dôležitou úlohou: rozbiť tvoje ego na prach a prebudiť ťa do tvojej pravej podstaty.",
+      },
+      { type: "h2", text: "Prečo to tak veľmi bolí?" },
+      {
+        type: "p",
+        text: "Lebo dvojplameň funguje ako nekompromisná zrkadlová stena, ktorá neukazuje len na tvoje povrchové nedostatky, ale neustále naráža na tie najhlbšie, často po stáročia a generácie odovzdávané vzorce správania, vnútorné tiene a odtlačky starej bolesti.",
+      },
+      {
+        type: "p",
+        text: "Keď sa nájdete a dotknete jeden druhého na energetickej úrovni, spustí sa tlak na všetko, čo v tebe nie je pravdivé:",
+      },
+      {
+        type: "list",
+        items: [
+          "Zrkadlo závislosti a strachu z opustenia — Keď sa v tebe prebudí tvoj praveký strach zo samoty a nedostatku uznania, môže ťa to úplne paralyzovať. Tvoj Dvojplameň sa vtedy nevedomky premení na partnera, ktorý uteká, ako „runner“. A čím viac za ním bežíš a snažíš sa ho zastaviť, ako „chaser“, tým rýchlejšie ti mizne v diaľke. Uniká pred tvojím vnútorným kŕčom, no v skutočnosti ti tým zrkadlí tvoj vlastný útek od seba.",
+          "Zrkadlo kontroly a nedôvery — Tvoja potreba riadiť, kedy sa ozve, ako sa zachová a kedy konečne „pochopí“, je len maskou pre hlbokú nedôveru v život. Preto na tvoj tlak odpovie chladom alebo mlčaním. Tým ti našepkáva, že kontrola je len ilúzia ega a že jediná cesta k úľave vedie cez odovzdanie sa.",
+          "Zrkadlo vlastnej zrady — Pýtaš sa, ako ti môže ubližovať niekto, s kým cítiš takú neuveriteľnú prepojenosť a lásku? Odpoveď je až mrazivo jednoduchá. Zakaždým, keď ustúpiš od svojich hraníc, poprieš svoju pravdu a opustíš svoje potreby len preto, aby ste ostali spolu, okamžite sa ti to vráti v podobe neúcty. Tým ti však vôbec nezrkadlí svoj postoj k tebe, ako by sa mohlo zdať. V skutočnosti ti tým zrkadlí tvoj vlastný postoj k sebe. Poukazuje presne na tie miesta, kde zrádzaš svoju hodnotu.",
+        ],
+      },
+      { type: "h2", text: "Ako vystúpiť z kruhu bolestivých zrkadiel?" },
+      {
+        type: "p",
+        text: "Zrkadlá v tvojom živote vždy boli a vždy budú. Zrkadlo Dvojplameňa však prestane pichať do boľavých miest až vtedy, keď zo seba zhodíš potrebu vlastniť, meniť, alebo vychovávať.",
+      },
+      {
+        type: "quote",
+        text: "Transformácia nenastane vtedy, keď budeš robiť všetko preto, aby sa tvoj Dvojplameň vrátil, ale vtedy, keď sa pozrieš na seba a objavíš svoju vlastnú celistvosť.",
+      },
+      {
+        type: "p",
+        text: "V tej chvíli sa zmení celá frekvencia tvojho života a existencie. Tlak zmizne a ty prestaneš byť človekom, ktorý žobre o pozornosť či lásku a staneš sa človekom, ktorý je láskou sám pre seba.",
+      },
+      { type: "h2", text: "Ako vrátiť energiu domov?" },
+      {
+        type: "p",
+        text: "Keď hovoríme o zrkadlách, ktoré nás vedú k vlastnej celistvosti, napadne nám veľa radikálnych a logických riešení. No každý, kto si touto cestou prechádza, veľmi dobre vie, že spojenie Dvojplameňov nie je ako klasický vzťah a nedá sa vyriešiť bežnými poučkami zo sveta ega. Energetická sila vašich zrkadiel je natoľko intenzívna, že ťa opakovane zráža na kolená a prevracia celý tvoj doterajší svet naruby.",
+      },
+      {
+        type: "p",
+        text: "Ak sa vedome rozhodneš stiahnuť svoju energiu späť k sebe, neznamená to, že bolesť zo dňa na deň zmizne. Často príde vlna vyčerpania a pocit, že strácaš časť zo seba. A to je v poriadku.",
+      },
+      {
+        type: "p",
+        text: "Neexistuje však žiadny zázračný návod na oprostenie sa od zrkadiel a na rýchlu úľavu. No sú tu nástroje, ako udržať vedomie a stabilitu v hmote v momentoch, kedy ťa vlastné vnútro transformuje v tých najhlbších vrstvách, pretože vstúpiť do svojej sily si vyžaduje obrovskú vnútornú odvahu a neustálu prácu so svojím energetickým poľom:",
+      },
+      {
+        type: "list",
+        items: [
+          "Netrestaj sa za to, že opäť padneš na dno alebo pocítiš slabosť. Tento proces je často náročný a práca na energetickej úrovni si vyžaduje čas a nesmiernu trpezlivosť.",
+          "Kedykoľvek zacítiš, že tvoja myseľ a vnímanie opúšťajú tvoje telo, je čas dostať svoju energiu späť. Vtedy si v sebe vedome povedz: „Sťahujem celú svoju energiu, svetlo a silu znova k sebe.“",
+          "A keď je energetický tlak najsilnejší, potrebuješ sa uzemniť. Preto obráť svoju pozornosť k základom tela – dychu, dotyku so zemou, chôdzi či pohybu. Hmota je pri tejto transformácii tvojím najbezpečnejším prístavom, o ktorý sa môžeš kedykoľvek oprieť.",
+        ],
+      },
     ],
   },
   {

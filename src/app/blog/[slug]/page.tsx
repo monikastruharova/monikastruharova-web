@@ -1,11 +1,26 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/Container";
 import { CTABlock } from "@/components/CTABlock";
 import { BlogBody } from "@/components/BlogBody";
-import { blogCategories, blogPosts, postBySlug } from "@/data/blog";
+import { MandalaDivider } from "@/components/MandalaDivider";
+import { blogCategories, blogPosts, postBySlug, type BlogBlock } from "@/data/blog";
+
+function estimateReadingMinutes(blocks?: BlogBlock[]) {
+  if (!blocks) return null;
+  const words = blocks
+    .map((b) => {
+      if (b.type === "p" || b.type === "h2" || b.type === "quote") return b.text;
+      if (b.type === "list") return b.items.join(" ");
+      return "";
+    })
+    .join(" ")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+  return Math.max(1, Math.round(words / 180));
+}
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
@@ -36,52 +51,61 @@ export default async function BlogPostPage({
   if (!post) notFound();
 
   const category = blogCategories.find((c) => c.slug === post.category);
+  const readingMinutes = estimateReadingMinutes(post.body);
+  const coverImage =
+    post.coverSrc && post.coverWidth && post.coverHeight
+      ? {
+          src: post.coverSrc,
+          width: post.coverWidth,
+          height: post.coverHeight,
+          alt: post.title,
+        }
+      : undefined;
 
   return (
     <>
-      <section className="pt-14 pb-10 md:pt-20">
-        <Container className="mx-auto max-w-3xl">
-          <Link href="/blog" className="text-sm font-semibold text-clay-dark">
-            ← Späť na blog
-          </Link>
-          <p className="mt-4 text-xs font-semibold tracking-wide text-sage-dark uppercase">
-            {category?.title}
-            {post.subcategory ? ` — ${post.subcategory}` : ""}
-          </p>
-          <h1 className="mt-2 font-serif text-3xl leading-tight text-ink md:text-5xl">
-            {post.title}
-          </h1>
+      <section className="pt-10 pb-6 md:pt-16 md:pb-8">
+        <Container>
+          <div className="mx-auto max-w-3xl">
+            <Link
+              href="/blog"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-clay-dark transition hover:underline"
+            >
+              ← Späť na blog
+            </Link>
+            <p className="mt-5 text-xs font-semibold tracking-[0.18em] text-sage-dark uppercase">
+              {category?.title}
+              {post.subcategory ? ` — ${post.subcategory}` : ""}
+            </p>
+            <h1 className="mt-2 font-serif text-3xl leading-tight text-ink md:text-5xl">
+              {post.title}
+            </h1>
+            {readingMinutes ? (
+              <p className="mt-4 text-xs font-medium tracking-wide text-ink-soft/80">
+                Čítanie cca {readingMinutes} min
+              </p>
+            ) : null}
+          </div>
         </Container>
       </section>
 
-      {post.coverSrc && post.coverWidth && post.coverHeight ? (
-        <section className="py-6 md:py-10">
-          <Container className="mx-auto max-w-3xl">
-            <Image
-              src={post.coverSrc}
-              alt={post.title}
-              width={post.coverWidth}
-              height={post.coverHeight}
-              priority
-              className="mx-auto h-auto w-full rounded-2xl border border-sand object-cover shadow-sm"
-            />
-          </Container>
-        </section>
-      ) : null}
+      <MandalaDivider />
 
-      <section className="py-6 md:py-10">
-        <Container className="mx-auto max-w-3xl">
-          {post.body ? (
-            <BlogBody blocks={post.body} />
-          ) : post.pending ? (
-            // Interná poznámka pre vývoj (nie je vidieť na webe): plný text tohto
-            // článku ešte čaká na dodanie od Moniky — pozri TODO.md.
-            <div className="rounded-[1.75rem] border border-sand bg-cream-dark/40 p-6 text-sm text-ink-soft md:p-8">
-              <p className="font-serif text-lg text-ink">Tento článok pripravujeme.</p>
-              <p className="mt-2">{post.excerpt}</p>
-              <p className="mt-2">Čoskoro sa sem vrátime s jeho plným znením.</p>
-            </div>
-          ) : null}
+      <section className="py-8 md:py-12">
+        <Container>
+          <div className="mx-auto max-w-3xl">
+            {post.body ? (
+              <BlogBody blocks={post.body} coverImage={coverImage} />
+            ) : post.pending ? (
+              // Interná poznámka pre vývoj (nie je vidieť na webe): plný text tohto
+              // článku ešte čaká na dodanie od Moniky — pozri TODO.md.
+              <div className="rounded-[1.75rem] border border-sand bg-cream-dark/40 p-6 text-sm text-ink-soft md:p-8">
+                <p className="font-serif text-lg text-ink">Tento článok pripravujeme.</p>
+                <p className="mt-2">{post.excerpt}</p>
+                <p className="mt-2">Čoskoro sa sem vrátime s jeho plným znením.</p>
+              </div>
+            ) : null}
+          </div>
         </Container>
       </section>
 

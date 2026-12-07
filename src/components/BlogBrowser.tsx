@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import type { BlogPost, BlogSection } from "@/data/blog";
 
@@ -105,8 +106,21 @@ function PostGrid({ posts }: { posts: BlogPost[] }) {
           href={`/blog/${post.slug}`}
           className="flex flex-col rounded-[1.75rem] border border-sand bg-white/50 p-6 transition hover:-translate-y-1 hover:shadow-md"
         >
-          <h3 className="font-serif text-lg text-ink">{post.title}</h3>
-          <p className="mt-2 line-clamp-3 text-sm text-ink-soft">{post.excerpt}</p>
+          {post.coverSrc ? (
+            <div className="flex items-start gap-3.5">
+              <Image
+                src={post.coverSrc}
+                alt=""
+                width={64}
+                height={64}
+                className="h-14 w-14 shrink-0 rounded-2xl border border-sand/80 object-cover object-top"
+              />
+              <h3 className="font-serif text-lg leading-snug text-ink">{post.title}</h3>
+            </div>
+          ) : (
+            <h3 className="font-serif text-lg leading-snug text-ink">{post.title}</h3>
+          )}
+          <p className="mt-2.5 line-clamp-3 text-sm text-ink-soft">{post.excerpt}</p>
         </Link>
       ))}
     </div>
