@@ -9,7 +9,7 @@ import { MeditationBlock } from "@/components/MeditationBlock";
 import { MandalaDivider } from "@/components/MandalaDivider";
 import { services, dvojplamenTeaser } from "@/data/services";
 import { testimonialsByIds } from "@/data/testimonials";
-import { blogPosts } from "@/data/blog";
+import { blogPosts, postThumbnailSrc } from "@/data/blog";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -214,32 +214,35 @@ Prijmi teda odo mňa túto krátku meditáciu ako malý darček na tvoju cestu k
             </Link>
           </div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {blogPosts.slice(0, 3).map((post) => (
-              <Link
-                key={post.slug}
-                href={`/blog/${post.slug}`}
-                className="flex flex-col rounded-[1.75rem] border border-sand bg-white/50 p-6 transition hover:-translate-y-1 hover:shadow-md"
-              >
-                <p className="text-xs font-semibold tracking-wide text-sage-dark uppercase">
-                  Príbehy zo života
-                </p>
-                {post.coverSrc ? (
-                  <div className="mt-2.5 flex items-start gap-3.5">
-                    <Image
-                      src={post.coverSrc}
-                      alt=""
-                      width={64}
-                      height={64}
-                      className="h-14 w-14 shrink-0 rounded-2xl border border-sand/80 object-cover object-top"
-                    />
-                    <h3 className="font-serif text-lg leading-snug text-ink">{post.title}</h3>
-                  </div>
-                ) : (
-                  <h3 className="mt-2 font-serif text-lg leading-snug text-ink">{post.title}</h3>
-                )}
-                <p className="mt-2.5 line-clamp-3 text-sm text-ink-soft">{post.excerpt}</p>
-              </Link>
-            ))}
+            {blogPosts.slice(0, 3).map((post) => {
+              const thumb = postThumbnailSrc(post);
+              return (
+                <Link
+                  key={post.slug}
+                  href={`/blog/${post.slug}`}
+                  className="flex flex-col rounded-[1.75rem] border border-sand bg-white/50 p-6 transition hover:-translate-y-1 hover:shadow-md"
+                >
+                  <p className="text-xs font-semibold tracking-wide text-sage-dark uppercase">
+                    Príbehy zo života
+                  </p>
+                  {thumb ? (
+                    <div className="mt-2.5 flex items-start gap-3.5">
+                      <Image
+                        src={thumb}
+                        alt=""
+                        width={64}
+                        height={64}
+                        className="h-14 w-14 shrink-0 rounded-2xl border border-sand/80 object-cover object-top"
+                      />
+                      <h3 className="font-serif text-lg leading-snug text-ink">{post.title}</h3>
+                    </div>
+                  ) : (
+                    <h3 className="mt-2 font-serif text-lg leading-snug text-ink">{post.title}</h3>
+                  )}
+                  <p className="mt-2.5 line-clamp-3 text-sm text-ink-soft">{post.excerpt}</p>
+                </Link>
+              );
+            })}
           </div>
         </Container>
       </section>

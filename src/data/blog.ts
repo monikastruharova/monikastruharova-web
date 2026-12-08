@@ -1782,6 +1782,14 @@ export function postBySlug(slug: string) {
   return blogPosts.find((p) => p.slug === slug);
 }
 
+export function postThumbnailSrc(post: BlogPost): string | undefined {
+  if (post.coverSrc) return post.coverSrc;
+  const inline = post.body?.find(
+    (b): b is Extract<BlogBlock, { type: "image" }> => b.type === "image" && Boolean(b.src),
+  );
+  return inline?.src;
+}
+
 // Jedna "sekcia" = kategória, alebo (ak kategória má podsekcie) jedna
 // podsekcia v rámci nej — použité na vykreslenie preklikávacích záložiek na
 // /blog namiesto dlhého scrollovania cez všetko naraz.

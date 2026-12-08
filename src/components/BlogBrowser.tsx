@@ -97,32 +97,44 @@ export function BlogBrowser({
   );
 }
 
+function thumbnailSrc(post: BlogPost): string | undefined {
+  if (post.coverSrc) return post.coverSrc;
+  const inline = post.body?.find(
+    (b): b is Extract<BlogPost["body"] extends (infer U)[] | undefined ? U : never, { type: "image" }> =>
+      b.type === "image" && Boolean(b.src),
+  );
+  return inline?.src;
+}
+
 function PostGrid({ posts }: { posts: BlogPost[] }) {
   return (
     <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {posts.map((post) => (
-        <Link
-          key={post.slug}
-          href={`/blog/${post.slug}`}
-          className="flex flex-col rounded-[1.75rem] border border-sand bg-white/50 p-6 transition hover:-translate-y-1 hover:shadow-md"
-        >
-          {post.coverSrc ? (
-            <div className="flex items-start gap-3.5">
-              <Image
-                src={post.coverSrc}
-                alt=""
-                width={64}
-                height={64}
-                className="h-14 w-14 shrink-0 rounded-2xl border border-sand/80 object-cover object-top"
-              />
+      {posts.map((post) => {
+        const thumb = thumbnailSrc(post);
+        return (
+          <Link
+            key={post.slug}
+            href={`/blog/${post.slug}`}
+            className="flex flex-col rounded-[1.75rem] border border-sand bg-white/50 p-6 transition hover:-translate-y-1 hover:shadow-md"
+          >
+            {thumb ? (
+              <div className="flex items-start gap-3.5">
+                <Image
+                  src={thumb}
+                  alt=""
+                  width={64}
+                  height={64}
+                  className="h-14 w-14 shrink-0 rounded-2xl border border-sand/80 object-cover object-top"
+                />
+                <h3 className="font-serif text-lg leading-snug text-ink">{post.title}</h3>
+              </div>
+            ) : (
               <h3 className="font-serif text-lg leading-snug text-ink">{post.title}</h3>
-            </div>
-          ) : (
-            <h3 className="font-serif text-lg leading-snug text-ink">{post.title}</h3>
-          )}
-          <p className="mt-2.5 line-clamp-3 text-sm text-ink-soft">{post.excerpt}</p>
-        </Link>
-      ))}
+            )}
+            <p className="mt-2.5 line-clamp-3 text-sm text-ink-soft">{post.excerpt}</p>
+          </Link>
+        );
+      })}
     </div>
   );
 }
