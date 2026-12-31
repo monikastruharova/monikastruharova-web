@@ -41,6 +41,400 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "dopaminovy-skriatok-1-tvoj-mobil-ta-ovlada",
+    title: "Dopamínový škriatok 1 — Tvoj mobil ťa ovláda. Ako?",
+    category: "pribehy-zo-zivota",
+    excerpt:
+      "Mobil je najdostupnejšou drogou dnešnej doby. Kto je nenásytný chemický škriatok dopamín, prečo hľadá rýchle skratky a ako s ním prestať bojovať?",
+    ctaLabel: "Objav terapiu Cesta",
+    ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-dopaminovy-skriatok-1.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
+    pending: false,
+    body: [
+      { type: "p", text: "Každý z nás je na niečom závislý. A mobil je tou najdostupnejšou drogou dnešnej doby. Navyše, je absolútne legálny..." },
+      {
+        type: "p",
+        text: "A hlavným podporovateľom našej závislosti sa potichu stal jeden nenásytný chemický škriatok. Volá sa DOPAMÍN.",
+      },
+      {
+        type: "p",
+        text: "Všetci to poznáme... Prídeme domov po ťažkom dni a chceme si len na minútku sadnúť... a zrazu zistíme, že už pol hodinu bezducho skrolujeme videá s mačkami, otvárame chladničku, hoci nie sme hladní, alebo robíme čokoľvek iné pre chvíľkový únik z reality...",
+      },
+      {
+        type: "p",
+        text: "Stojí za tým prefíkaný nezbedník ukrývajúci sa v našom mozgu.",
+      },
+      {
+        type: "quote",
+        text: "Dopamín je tichý a nenápadný vnútorný hlas, ktorý nám do ucha vytrvalo šepká: „Poď, ešte raz klikni. Otvor tú chladničku. Zjedz ten koláč. Ešte jedno video.“",
+      },
+      { type: "h2", text: "Hormón túžby a očakávania" },
+      {
+        type: "p",
+        text: "Dopamín nie je hormón, ktorý sa vyplaví až vtedy, keď sme šťastní. On sa vyplaví TESNE PREDTÝM.",
+      },
+      {
+        type: "p",
+        text: "Je to hormón TÚŽBY a OČAKÁVANIA. Je to presne ten vnútorný nepokoj, ktorý nás núti niečo spraviť. A keď to spravíme, mozog nám dá malú dávku odmeny. Chvíľkovú úľavu.",
+      },
+      {
+        type: "p",
+        text: "Trvá to asi tak tri sekundy. A hneď nato ten škriatok zakričí: „Super! A teraz znova!“",
+      },
+      {
+        type: "p",
+        text: "Náš mozog však nerozozná, či si dopamín vypýta zo zdravých vecí — ako keď dobehneme do cieľa alebo objímeme niekoho, koho máme radi — alebo z rýchlych skratiek, akými sú skrolovanie telefónu, sladkosti, cigareta či podvedomé ohrýzanie nechtov.",
+      },
+      {
+        type: "p",
+        text: "On chce jednoducho svoju dávku. Hneď a bez námahy!",
+      },
+      { type: "h2", text: "Ako na škriatka bez výčitiek" },
+      {
+        type: "p",
+        text: "Keď si však uvedomíme, ako tento škriatok funguje, prestaneme sa na seba tak veľmi hnevať.",
+      },
+      {
+        type: "p",
+        text: "A preto, keď nabudúce chytíte do ruky telefón, alebo začnete robiť nejaký starý zlozvyk, nemusíte si to hneď vyčítať. Stačí sa usmiať a povedať si:",
+      },
+      {
+        type: "quote",
+        text: "„Aha! To si len ty, dopamín? Zase hľadáš rýchlu úľavu?“",
+      },
+      {
+        type: "p",
+        text: "Dopamín totiž potrebujeme. Bez neho by sme ráno ani nevstali z postele. Ale namiesto zlozvykov, ktoré nás samých hnevajú, mu môžeme ponúknuť aj niečo naozaj dobré a výživné.",
+      },
+      {
+        type: "p",
+        text: "Ktorú „rýchlu skratku“ podsúva najradšej dopamínový škriatok vám?",
+      },
+      {
+        type: "p",
+        text: "V najbližšom článku sa dozviete, čo má dopamín spoločné s tigrami a dinosaurami.",
+      },
+      {
+        type: "p",
+        text: "A ak cítite, že váš dopamínový škriatok vás riadi viac, než by ste chceli, a je pre vás ťažké zmeniť jeho správanie, rada vás prevediem cestou k zmene.",
+      },
+    ],
+  },
+  {
+    slug: "dopaminovy-skriatok-2-pozor-tiger-utoci",
+    title: "Dopamínový škriatok 2 — Pozor, tiger útočí!",
+    category: "pribehy-zo-zivota",
+    excerpt:
+      "Prečo sa dopamínový škriatok z ničoho nič ozve a žiada si rýchlu úľavu? Náš praveký mozog si totiž myslí, že na nás útočí šabľozubý tiger.",
+    ctaLabel: "Objav terapiu Cesta",
+    ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-dopaminovy-skriatok-2.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
+    pending: false,
+    body: [
+      {
+        type: "p",
+        text: "V minulom článku sme sa zoznámili s naším hormonálnym škriatkom. Už vieme, že keď sa zobudí, chce odmenu a chce ju HNEĎ.",
+      },
+      {
+        type: "p",
+        text: "Prečo sa však ten náš škriatok kedykoľvek len tak z ničoho nič ukáže a začne nepríčetne kričať?",
+      },
+      {
+        type: "quote",
+        text: "Odpoveď je veľmi jednoduchá: Náš praveký mozog si totiž myslí, že nás ide zožrať šabľozubý tiger.",
+      },
+      {
+        type: "p",
+        text: "V čase dinosaurov malo naše telo len tri základné obranné reakcie na nebezpečenstvo:",
+      },
+      {
+        type: "list",
+        items: ["BOJUJ", "UTEČ", "SCHOVAJ SA / ZAMRZNI"],
+      },
+      { type: "h2", text: "Moderná podoba pravekého tigra" },
+      {
+        type: "p",
+        text: "A teraz sa vráťme späť do 21. storočia. Kráčate po ulici alebo sedíte doma na gauči a je veľmi málo pravdepodobné, že na vás zaútočí nejaký tiger, však?",
+      },
+      { type: "p", text: "Ale zrazu..." },
+      {
+        type: "list",
+        items: [
+          "Dostanete nepríjemnú správu alebo zdrvujúcu kritiku.",
+          "Zažijete ostré odmietnutie, či veľmi bolestivé neprijatie.",
+          "Príde šéf alebo partner a neúprosne vás zatlačí do kúta.",
+          "Alebo len ucítite vnútornú neistotu a strach, že pre niekoho nie ste dosť dobrí.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Pre náš krehký nervový systém je to ten známy praveký tiger, no už má modernú podobu. Telo okamžite zavelí: „Pozor! Sme v ohrození! Musíme utiecť, alebo sa schovať!“",
+      },
+      {
+        type: "p",
+        text: "A mozog vyšle v momente ohrozenia obrovskú dávku stresového hormónu — kortizolu — a pýta si záchranné koleso. A hádajte, kto s tým kolesom pribehne? No predsa náš pohotový 🧚‍♂️.",
+      },
+      {
+        type: "p",
+        text: "A keďže dnes už nie je veľmi praktické pred rodinou či šéfom fyzicky utiecť do lesa a vyliezť na strom, vymysleli sme si nový, moderný útek:",
+      },
+      {
+        type: "list",
+        items: [
+          "Pozrieme si pár videí a možno zabudneme na ten tlak zvonka.",
+          "Pri ohrýzaní nechtov sa na chvíľu ukryjeme do svojho tajného sveta.",
+          "Zapálime si cigaretu a aspoň na 2 minúty vypneme hlavu.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Dopamínový škriatok nám okamžite letí na pomoc a ponúkne nám tú najrýchlejšiu skratku k úľave, aby sme pocit ohrozenia zvládli a „útok“ prežili.",
+      },
+      {
+        type: "quote",
+        text: "Preto je dôležité pochopiť, že ďalšia cigareta či ďalšie video nemusí hneď poukazovať na zlyhanie našej pevnej vôle. Je to len naše telo, ktoré sa nás snaží zachrániť a dostať do bezpečia.",
+      },
+      {
+        type: "p",
+        text: "A robí to spôsobom, ktorý sa mu v priebehu tisícok rokov najviac osvedčil.",
+      },
+      { type: "h2", text: "Čo teda urobiť, keď sa to opäť stane?" },
+      {
+        type: "p",
+        text: "Keď nabudúce ucítite tú obrovskú, neodolateľnú chuť utiecť k mobilu alebo k chladničke, na sekundu sa zastavte a opýtajte sa sami seba:",
+      },
+      {
+        type: "quote",
+        text: "„Aký tiger ma to v tejto chvíli naháňa? Pred čím chcem utiecť?“",
+      },
+      {
+        type: "p",
+        text: "Akonáhle si to pomenujete — „Aha, som v strese z tej poznámky...“ alebo „Aha, cítim sa osamelo...“ — ten praveký tiger začne strácať svoju silu.",
+      },
+      {
+        type: "p",
+        text: "Namiesto úteku ku starým zlozvykom potom stačí spraviť niečo úplne jednoduché:",
+      },
+      {
+        type: "list",
+        items: [
+          "Vytriasť to zo seba.",
+          "Zatancovať si a vydupať strach do podlahy.",
+          "Zhlboka sa nadýchnuť a povedať svojmu telu: „Sme v bezpečí. Žiaden tiger tu nie je. Môžeš vypnúť poplach.“ 🤍",
+        ],
+      },
+      {
+        type: "p",
+        text: "Mávate aj vy momenty, keď cítite, že váš mozog zapol režim „SCHOVAJ SA“? Čo je vaším najčastejším „záchranným úkrytom“?",
+      },
+      {
+        type: "p",
+        text: "A ak túžite lepšie pochopiť, čo sa v nás v stave ohrozenia deje a ako z toho von, prečítajte si aj článok „Vojna v nás – Sloboda v nás“.",
+      },
+    ],
+  },
+  {
+    slug: "dopaminovy-skriatok-3-chipsy-alebo-domaci-vyvar",
+    title: "Dopamínový škriatok 3 — Chipsy alebo domáci vývar?",
+    category: "pribehy-zo-zivota",
+    excerpt:
+      "Nie je dopamín ako dopamín. Ako rozlíšiť lacný dopamínový fast food od výživnej hostiny, po ktorej nezostávajú výčitky ani prázdno?",
+    ctaLabel: "Objav terapiu Cesta",
+    ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-dopaminovy-skriatok-3.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
+    pending: false,
+    body: [
+      {
+        type: "p",
+        text: "V predchádzajúcom článku sme zistili, že v nás žije malý dopamínový nezbedník, ktorého prebúdza náš vnútorný praveký tiger. Stačí jedno hrôzostrašné zarevanie a už stojí v pozore, akoby mu do pyžama pustili 220 voltov!",
+      },
+      {
+        type: "p",
+        text: "Dnes však odhalíme, prečo...",
+      },
+      {
+        type: "quote",
+        text: "NIE JE DOPAMÍN AKO DOPAMÍN — predstav si, že tvoj mozog je hladný a ty máš dve možnosti, ako ho nakŕmiť.",
+      },
+      { type: "h2", text: "1️⃣ Lacný, ale umelý dopamínový FAST FOOD" },
+      {
+        type: "p",
+        text: "To sú všetky tie veci, ktoré spravíš za sekundu a bez námahy:",
+      },
+      {
+        type: "list",
+        items: [
+          "Keď práve neskroluješ na sociálnych sieťach, tak bezdôvodne kontroluješ mobil alebo sa preklikávaš apkami, len pre pocit, že niečo vybavuješ.",
+          "Keď nemáš poruke sladké, hodí sa aj niečo slané, chrumkavé alebo s výraznou chuťou. Čipsy, tyčinky, sladené kapučíno z automatu, žuvačka. Ale aspoň tým zaženieš nudu či stres.",
+          "Ideš k zrkadlu a ako Sherlock Holmes pátraš po všetkých neposlušných šedinách, ktoré treba vytrhnúť. A možno tým oddiališ starnutie.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Čo sa stane? Tvoj mozog dostane v ultra krátkom momente obrovskú, instantnú dávku úľavy a ty sa zrazu cítiš dobre. Ale háčik je v tom, že to trvá fakt len zopár sekúnd.",
+      },
+      {
+        type: "p",
+        text: "Hneď potom hladina dopamínu padne ešte nižšie, než bola predtým. A zostane len ticho, výčitky, prázdno v duši a o to silnejší hlad po ďalšej „dávke“.",
+      },
+      { type: "h2", text: "2️⃣ Kvalitná a výživná dopamínová HOSTINA" },
+      {
+        type: "p",
+        text: "Sem však už patria veci, pri ktorých musíš spraviť aspoň malý pohyb alebo vytvoriť niečo nové:",
+      },
+      {
+        type: "list",
+        items: [
+          "Prečítaš si jednu kapitolu z knihy, vylúštiš krížovku alebo si len tak začneš na papier kresliť čmáranice.",
+          "Vyjdeš von a zhlboka sa nadýchneš čerstvého vzduchu, urobíš pár drepov alebo skočíš do obchodu pešo a nie autom.",
+          "Konečne dokončíš to, čo už dlho tlačíš pred sebou. A za odmenu nesiahneš po čokoláde, ale dopraješ si kúsok čerstvého ovocia alebo šálku voňavého čaju.",
+          "Úprimne sa porozprávaš alebo objímeš s niekým, s kým ti je dobre. Už aj pár slov s milou predavačkou v obchode, so susedom či s domácim miláčikom ti dá viac ako pozeranie do displeja.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Čo sa stane? Tento dopamín nepríde ako výbuch sopky. Prichádza pomalšie, ale drží ťa hore celé hodiny!",
+      },
+      {
+        type: "quote",
+        text: "Nezanecháva po sebe žiadnu opicu ani výčitky. Dá ti ten nádherný, teplý pocit v hrudi: „Hotovo! Mám zo seba obrovskú radosť!“",
+      },
+      { type: "h2", text: "Ako teda začať meniť menu pre tvojho škriatka?" },
+      {
+        type: "p",
+        text: "Samozrejme, nemusíš zo dňa na deň zrušiť všetky svoje malé neresti, prestať jesť či vyhodiť mobil von oknom. Tvoj škriatok by sa asi zbláznil a zmenil by sa na malého rozzúreného čerta, ktorému práve ukradli hračku.",
+      },
+      {
+        type: "p",
+        text: "Stačí, ak mu denne podáš aspoň jednu poctivú porciu radosti a uspokojivého úspechu.",
+      },
+      {
+        type: "p",
+        text: "Takže, keď nabudúce dostaneš obrovskú chuť na ten rýchly dopamínový fast food, skús si povedať:",
+      },
+      {
+        type: "quote",
+        text: "„Okej, dám ti tvoju odmenu. Ale najprv si dáme 5 minút skladania puzzle / 10 hlbokých nádychov / malé vytrasenie tela.“",
+      },
+      {
+        type: "p",
+        text: "Uvidíš, že po chvíli pohybu už ten rýchly dopamínový fast food nebudeš ani zďaleka tak veľmi potrebovať!",
+      },
+      {
+        type: "p",
+        text: "A presne o tom to je... Často stačí naozaj veľmi málo. Aj keď nie sme práve v pohode, stačí zopár vedomých dotykov... u mňa aj chvíľa so štvornohým parťákom a moja energia sa hneď mení...",
+      },
+      {
+        type: "p",
+        text: "Ktorý „domáci poctivý dopamín“ funguje najlepšie u teba?",
+      },
+    ],
+  },
+  {
+    slug: "dopaminovy-skriatok-4-kamosko-ides-na-dovolenku",
+    title: "Dopamínový škriatok 4 — Kamoško, ideš na dovolenku...",
+    category: "pribehy-zo-zivota",
+    excerpt:
+      "Starostlivosť o seba málokedy vyzerá ako meditácia v lotosovom sede. Ako som poslala svojho dopamínového škriatka na dovolenku a zažila ticho u kaderníčky.",
+    ctaLabel: "Ozvi sa mi",
+    ctaHref: "/kontakt",
+    coverSrc: "/images/blog-dopaminovy-skriatok-4.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
+    pending: false,
+    body: [
+      {
+        type: "p",
+        text: "Keď už toľko hovoríme o dopamíne, začala som si ho všímať aj vo svojom vlastnom živote... teda, skôr vo vlastnej hlave.",
+      },
+      {
+        type: "p",
+        text: "Lebo úprimne, starostlivosť o seba málokedy vyzerá tak, že stále meditujeme v lotosovom sede pri dymiacej tyčinke. Práve naopak, väčšinou robievame tie najobyčajnejšie veci na svete.",
+      },
+      {
+        type: "p",
+        text: "Všimli ste si, že slovo „dopamín“ má dnes horšiu povesť než susedov pes, ktorého štekot zobudí celú ulicu o tretej ráno? Škatuľkujeme ho len do kategórie našich najväčších previnení a hriechov. Bezduché skrolovanie, zbytočné vyjedanie chladničky, nekonečné nakupovanie...",
+      },
+      {
+        type: "p",
+        text: "Áno, lacný dopamín nám dá okamžitú úľavu, ale hneď po nej príde tá slávna mrazivá otázka: „Načo preboha toto robím?“",
+      },
+      {
+        type: "p",
+        text: "Lenže, ako vieme, existuje aj zdravá verzia dopamínu. A už vieme aj to, že tá nevzniká vtedy, keď si ublížime treťou tabuľkou čokolády, ale vtedy, keď pre seba urobíme niečo, čo síce vyžaduje milisekundu námahy, ale prinesie to ten božský, dlhodobý vnútorný pokoj.",
+      },
+      { type: "h2", text: "Príhoda z kaderníckeho kresla" },
+      {
+        type: "p",
+        text: "A tak som si ho išla dopriať aj ja, ku kamoške, kaderníčke. A samozrejme, môj neposedný dopamínový škriatok musel ísť so mnou. Veď doma by sa nudil. A ako už býva zvykom, ani chvíľu neobsedel na zadku.",
+      },
+      {
+        type: "p",
+        text: "Hneď, ako mi kamoška capla na hlavu alobalový turban a ja som nemohla pohnúť ani brvou, začal v mojej kabelke vykrikovať:",
+      },
+      {
+        type: "quote",
+        text: "„Vezmi ten mobil! No tak, veď len na dve sekundy! Určite niekto práve napísal niečo súrne!“",
+      },
+      {
+        type: "p",
+        text: "Neskutočne na mňa tlačil a dychtivo mi podsúval všetky možné a nemožné situácie, ktoré by sa mohli stať, ak ten telefón nevytiahnem. Tlak, vyhrážky, výčitky, strach... Jasné, že som mu podľahla! A on si zrazu vydýchol. Dosiahol, čo chcel!",
+      },
+      {
+        type: "p",
+        text: "Nepočítal však s tým, že odhalím, o čo mu celý čas ide. Po minútke kontrolovania mobilu som sa zastavila, zdvihla obočie (respektíve sa o to pokúsila cez ten turban) a mobil som rázne odložila.",
+      },
+      {
+        type: "p",
+        text: "A bolo mi úplne jedno, že škriatok v mojom vnútri práve dostal infarkt. Vedela som, že ak ho budem ignorovať, prestane od hnevu dupotať nožičkami. A presne to sa stalo.",
+      },
+      {
+        type: "p",
+        text: "Zavrela som oči, nechala sa obklopiť hudbou v salóne a zrazu... ticho. Myseľ vypla, telo povolilo a bolo to neskutočné!",
+      },
+      { type: "h2", text: "Obyčajné chvíle nie sú luxus" },
+      {
+        type: "p",
+        text: "Tieto zdanlivo obyčajné chvíle však nie sú žiadny luxus. Je to hlboký, láskavý odkaz nášmu nervovému systému:",
+      },
+      {
+        type: "quote",
+        text: "„Záleží mi na tebe. Vidím ťa. A teraz, prosím, vypni.“",
+      },
+      {
+        type: "p",
+        text: "Lebo starať sa o svoju dušu neznamená len riešiť kozmické energie. Znamená to aj objať svoje vlastné fyzické telo, zložiť z neho únavu a dopriať mu reštart.",
+      },
+      {
+        type: "p",
+        text: "Takže, keď som odchádzala od kaderníčky s novým účesom, nebolo to len o strihu. Bola to čistá, čerstvá vlna novej sily, ktorú môj mozog dostal len preto, že som svojho škriatka konečne poslala na dovolenku.",
+      },
+      {
+        type: "p",
+        text: "A čo vy, priatelia? Kedy naposledy ste poslali svojho dopamínového škriatka na nútenú dovolenku a urobili niečo pre čistú radosť zo seba?",
+      },
+      { type: "h2", text: "Malý tip na záver" },
+      {
+        type: "p",
+        text: "Vyskúšajte si neotvoriť dva dni Instagram či Facebook. Zistíte pri tom zaujímavú vec... Kým váš vnútorný dopamínový škriatok bude stále viac v pohode, algoritmový škriatok vo vašom mobile dostane taký silný záchvat paniky, že vám začne posielať milióny upozornení, akoby bez vás svet prestal existovať.",
+      },
+      {
+        type: "p",
+        text: "Aj takto funguje moderná dopamínová realita. Týmto článkom uzatváram našu veselú minisériu o dopamínovom škriatkovi. Verím, že ste si to užili tak ako ja a že vás moje príspevky pobavili.",
+      },
+      {
+        type: "p",
+        text: "A ak máte ešte pocit, že napriek pevnej vôli často strácate nad svojimi impulzmi kontrolu, neváhajte mi zavolať.",
+      },
+    ],
+  },
+  {
     slug: "svet-je-jedno-velke-zrkadlo",
     title: "Svet je jedno veľké zrkadlo",
     category: "pribehy-zo-zivota",
@@ -1094,6 +1488,9 @@ export const blogPosts: BlogPost[] = [
       "Zóna komfortu je vychodenou koľajou, ktorú nechceme opustiť — hoci práve za jej hranicami nájdeme rast, sebavedomie a naplnenejší život. 5 krokov, ako z nej vykročiť.",
     ctaLabel: "Objav terapiu Cesta",
     ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-komfortna-zona-5-krokov.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Každý z nás pozná ten pocit… keď sa ráno preberieme a len tak ležíme vo svojej posteli a nechce sa nám vstať. Sme ako húsenica zabalená v mäkučkom, teplom zámotku. Vonku je možno chladno a sychravo, no vo vnútri je veľmi útulne." },
@@ -1230,6 +1627,9 @@ export const blogPosts: BlogPost[] = [
       "Keď máme pocit, že nás niekto neustále brzdí, kľúč k slobode sa neskrýva vonku, ale v nás samých — v ranách, ktoré čakajú na zahojenie.",
     ctaLabel: "Objav terapiu Cesta",
     ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-otvorme-sa-svojmu-skutocnemu-potencialu.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Mávate občas nepríjemný pocit, že sa neviete pohnúť z miesta, nech sa o to akokoľvek snažíte? Že vám v tom neustále niečo alebo niekto bráni? Partner či partnerka, deti, práca, zdravie, vedomosti?" },
@@ -1258,6 +1658,9 @@ export const blogPosts: BlogPost[] = [
       "Príbeh o žene, ktorá prešla dlhú cestu hojenia — a predsa ju jedného rána dobehol tlak, ktorý ju naučil, že posledným krokom je vstúpiť do vlastnej sily.",
     ctaLabel: "Objav terapiu Cesta",
     ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-do-kedy-este.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Jedna sympatická žena veľmi intenzívne pracovala na tom, aby sa dostala do svojej sily." },
@@ -1302,6 +1705,9 @@ export const blogPosts: BlogPost[] = [
       "Prvá skúsenosť so zákonom príťažlivosti — a lekcia o tom, že vesmír nepotrebuje detailný zoznam, len jasné, dôverujúce srdce.",
     ctaLabel: "Objav terapiu Cesta",
     ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-ako-si-spravne-zelat-1.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Na túto tému už vzniklo veľa článkov, kníh a videí. No z vlastnej skúsenosti viem, že hoci poznáme zákon príťažlivosti, z času na čas si ho predsa len potrebujeme pripomenúť. Pozrieť sa naň z nového uhla pohľadu." },
@@ -1329,6 +1735,9 @@ export const blogPosts: BlogPost[] = [
       "Ak sami nevieme, čo chceme, nemôžeme čakať, že nám to príde do života. O jasnosti želania a odvahe ísť za tým, čo nás napĺňa.",
     ctaLabel: "Objav terapiu Cesta",
     ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-ako-si-spravne-zelat-2.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "quote", text: "„Svet otvára cestu ľuďom, ktorí vedia, kam idú.“ — R. W. Emerson" },
@@ -1355,6 +1764,9 @@ export const blogPosts: BlogPost[] = [
       "Naša nádoba snov musí byť najprv prázdna, aby sme do nej mohli naliať niečo nové. O pustení starého, aby mohlo prísť to, po čom túžime.",
     ctaLabel: "Objav terapiu Cesta",
     ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-ako-si-spravne-zelat-3.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Požiadaj a dostaneš. Znie to tak jednoducho. No niekedy to proste nejde." },
@@ -1380,6 +1792,9 @@ export const blogPosts: BlogPost[] = [
       "Príbehy želaní, ktoré sa splnili bez chybičky — od vysnívanej práce až po nový vzťah. Dôkaz, že vesmír vždy odpovie.",
     ctaLabel: "Objav terapiu Cesta",
     ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-ako-si-spravne-zelat-4.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "V troch predchádzajúcich článkoch sme odkryli najzásadnejšie chyby, ktoré môžeme pri želaniach urobiť." },
@@ -1408,6 +1823,9 @@ export const blogPosts: BlogPost[] = [
       "Podivný pocit po stretnutí odhalil hlbokú pravdu — čím viac niečo odmietame, tým viac to rastie. O uvedomení, ktoré prichádza, keď prestaneme odmietať.",
     ctaLabel: "Objav terapiu Cesta",
     ctaHref: "/sluzby/terapia-cesta",
+    coverSrc: "/images/blog-tym-ze-nieco-odmietame-tomu-davame-silu.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Koľkokrát ste si v živote povedali, že v nejakej dávnej situácii ste sa mohli rozhodnúť inak? Oľutovali svoje rozhodnutia a činy?" },
@@ -1607,6 +2025,9 @@ export const blogPosts: BlogPost[] = [
       "Prečo pri niektorých ľuďoch cítime nevysvetliteľné puto a pri iných potrebu utiecť? O dvojplameni ako o dokonalom zrkadle našej duše.",
     ctaLabel: "Preskúmať tému Dvojplameň",
     ctaHref: "/dvojplamen",
+    coverSrc: "/images/blog-kto-je-dvojplamen.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Položili ste si niekedy otázku, ako je možné, že niektorí ľudia popri nás prejdú bez povšimnutia a pri iných sa cítime vyslovene príjemne? A potom sú aj takí, pred ktorými máme potrebu utiecť a ich životnú cestu nadobro oddeliť od tej našej?" },
@@ -1636,6 +2057,9 @@ export const blogPosts: BlogPost[] = [
       "Pochopenie cesty a práca na sebe — dva piliere, bez ktorých sa na ceste dvojplameňa nedá napredovať. Osobná skúsenosť s hľadaním tej správnej metódy.",
     ctaLabel: "Preskúmať tému Dvojplameň",
     ctaHref: "/dvojplamen",
+    coverSrc: "/images/blog-dva-klucove-faktory-cesty-dvojplamena.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "quote", text: "„Ľudia sa vydávajú rôznymi cestami, aby našli uspokojenie a šťastie. To, že nie sú na Vašej ceste, ešte neznamená, že sa stratili.“ — Dalajláma" },
@@ -1682,6 +2106,9 @@ export const blogPosts: BlogPost[] = [
       "Tušil Dante Alighieri vo svojej Božskej komédii, čo je dvojplameň? O ceste z pekla cez očistec do raja, ktorú dvojplamene prežívajú znova a znova.",
     ctaLabel: "Preskúmať tému Dvojplameň",
     ctaHref: "/dvojplamen",
+    coverSrc: "/images/blog-dvojplamen-peklo-alebo-raj.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Tušil Dante Alighieri, jeden z najvýznamnejších svetových básnikov žijúci v stredovekom Taliansku, čo je „dvojplameň“?" },
@@ -1712,6 +2139,9 @@ export const blogPosts: BlogPost[] = [
       "Kniha „V objatí duše“ vznikla v jednom z najťažších období života — a priniesla so sebou tri dôležité uvedomenia o tom, komu je jej posolstvo určené.",
     ctaLabel: "Preskúmať tému Dvojplameň",
     ctaHref: "/dvojplamen",
+    coverSrc: "/images/blog-kniha-o-dvojplamenoch.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Knihu „V objatí duše“ som začala písať v jednom z najhorších období svojho života." },
@@ -1748,6 +2178,9 @@ export const blogPosts: BlogPost[] = [
       "Ako sa z pasce obete, presvedčení o vlastnej malosti a opakovaných pádov stáva cesta späť k vlastnej sile a k diamantu, ktorý sme v sebe celý čas ukrývali.",
     ctaLabel: "Preskúmať tému Dvojplameň",
     ctaHref: "/dvojplamen",
+    coverSrc: "/images/blog-z-obete-do-svojej-sily.jpg",
+    coverWidth: 1254,
+    coverHeight: 1254,
     pending: false,
     body: [
       { type: "p", text: "Energia dvojplameňov je jedinečná. Bez ohľadu na to, či sme zjednotení so svojou druhou polovicou alebo nie, naša vnútorná žiara môže mať obrovskú moc." },
